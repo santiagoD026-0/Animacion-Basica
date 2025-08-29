@@ -1,0 +1,16 @@
+.cuadro {
+  width: 100px;
+  height: 100px;
+  background: #e53935;
+  position: relative;
+  animation: move 2s linear infinite alternate; 
+}
+
+@keyframes move {
+  from {
+    transition: translateX(0);
+  }
+  to {
+    transform: translateX(300px);
+  }
+}
